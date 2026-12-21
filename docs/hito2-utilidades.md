@@ -25,7 +25,7 @@ src/
 
 ## Entidades
 
-- **SolicitudInformacion:** campos, opciones y reglas tomados del formulario del `BRIEFING.md` (Hito 1).
+- **SolicitudInformacion:** campos, opciones y reglas tomados del formulario del `docs/briefings/hito1-sitio-web.md` (Hito 1).
 - **Carrier:** transportistas del briefing (UPS, FedEx, DHL, MRW, SEUR). Se agregaron `costoPorKg` y `tasaEntregaATiempo` porque `CONTEXT.md` indica que hoy no existen datos de tasa de entrega a tiempo ni coste por kg, y los reportes de agregación necesitan campos numéricos.
 
 ## Decisiones
