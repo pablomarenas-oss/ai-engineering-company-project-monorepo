@@ -32,7 +32,7 @@ El README raíz describe una arquitectura monorepo con interfaces en `uis/`, bac
 | `npm run typecheck` | Ejecuta `tsc --noEmit`. [package.json](../package.json) |
 | `npm run demo` | Ejecuta `tsx src/demo.ts`. [package.json](../package.json) |
 
-Los scripts están declarados en el manifiesto; su ejecución correcta no se da por verificada en esta documentación. [package.json](../package.json)
+Los scripts están declarados en el manifiesto; los resultados de la última ejecución están en [progress.md](./progress.md). [package.json](../package.json)
 
 ## Decisiones tomadas y evidencia
 

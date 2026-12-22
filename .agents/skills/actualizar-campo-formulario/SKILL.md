@@ -52,7 +52,7 @@ Esta tabla refleja `docs/briefings/hito1-sitio-web.md`. Para modificar o sustitu
 | Comentarios o necesidades específicas | `textarea` | No | Máximo 500 caracteres; el briefing pide contador visible | `Los comentarios no pueden exceder 500 caracteres (quedan X)` — reemplazar `X` según el texto definido para el caso | — |
 | Acepto política de privacidad | `checkbox` | Sí | Debe estar marcado para enviar | `Debes aceptar la política de privacidad para continuar` | Marcado / sin marcar |
 
-**Regla ante contradicciones:** la tabla transcribe el briefing, no resuelve discrepancias conocidas. Por ejemplo, la regla telefónica actualmente difiere entre `validation.js` y `src/utils/validations.ts`; el mensaje de email en el código no coincide literalmente con el marcador entre ángulos del briefing, y el texto dinámico de comentarios está expresado de forma distinta. Si el campo elegido tiene una discrepancia entre briefing, HTML, JavaScript, modelo o validador, detente, describe cada versión y pregunta cuál debe prevalecer. No elijas silenciosamente una.
+**Regla ante contradicciones:** la tabla transcribe el briefing, no resuelve discrepancias conocidas. Por ejemplo, el mensaje de email en el código no coincide literalmente con el marcador entre ángulos del briefing, y el texto dinámico de comentarios está expresado de forma distinta. Si el campo elegido tiene una discrepancia entre briefing, HTML, JavaScript, modelo o validador, detente, describe cada versión y pregunta cuál debe prevalecer. No elijas silenciosamente una.
 
 ## Pasos
 
