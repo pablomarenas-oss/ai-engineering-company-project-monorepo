@@ -26,7 +26,7 @@
         ? ""
         : "Ingresa un email corporativo válido (ejemplo: nombre@empresa.com)",
     telefono: () =>
-      /^\+\d{1,3}[\s-]?\d[\d\s-]{4,}$/.test(value("telefono").trim())
+      /^\+\d{1,3}(?:[\s-]?\d){6,14}$/.test(value("telefono").trim())
         ? ""
         : "El teléfono debe incluir código de país (ejemplo: +1 213 555 0147)",
     "sitio-web": () => {
