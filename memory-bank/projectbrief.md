@@ -21,11 +21,11 @@ El briefing completo de la empresa y del hito está en [BRIEFING.md](../BRIEFING
 | Logística Inversa | Sofía Ramos | Las devoluciones pasan por revisión humana y no hay criterios consistentes ni visibilidad suficiente de patrones. [CONTEXT.md](../CONTEXT.md) |
 | Experiencia del Cliente | Valentina Cruz | Los agentes atienden consultas repetitivas por varios canales sin tickets unificados ni base de conocimiento. [CONTEXT.md](../CONTEXT.md) |
 | Comercial y Relación con Clientes | Miguel Torres | Seguimiento de cuentas e informes a clientes manuales; falta visibilidad del riesgo de renovación. [CONTEXT.md](../CONTEXT.md) |
-| Personas | Rafael Sanz | Incorporación, accesos y respuestas a consultas internas se gestionan manualmente entre dos marcos laborales. [CONTEXT.md](../CONTEXT.md) |
+| Personas | Rafael Sanz | Incorporación, accesos y respuestas a consultas internas se gestionan manualmente entre dos marcos laborales. [BRIEFING.md](../BRIEFING.md) |
 | Tecnología | Andrés Kim (CTO) | Arquitectura heredada y no documentada, sistemas separados y ausencia de telemetría centralizada. [CONTEXT.md](../CONTEXT.md) |
 | Dirección Ejecutiva | CEO con nombre **pendiente de confirmar** | Informes semanales montados manualmente, con datos atrasados y sin una visión unificada por país. [CONTEXT.md](../CONTEXT.md) · [BRIEFING.md](../BRIEFING.md) |
 
-**Pendiente de confirmar:** la identidad del CEO es contradictoria. [CONTEXT.md](../CONTEXT.md) y [BRIEFING.md](../BRIEFING.md) mencionan Thomas Harry y Thomas Espinoza en distintos pasajes; [docs/briefings/hito1-sitio-web.md](../docs/briefings/hito1-sitio-web.md) menciona a Daniel Espinoza. No se elige una versión sin confirmación.
+**Pendiente de confirmar:** la identidad del CEO es contradictoria. [CONTEXT.md](../CONTEXT.md) menciona a Thomas Harry y Daniel Espinoza; [BRIEFING.md](../BRIEFING.md) menciona a Thomas Harry y Thomas Espinoza. No se elige una versión sin confirmación.
 
 ## Usuarios y stakeholders
 

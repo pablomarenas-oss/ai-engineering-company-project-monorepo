@@ -17,7 +17,7 @@ export interface ResultadoValidacion {
 
 const MAX_CARACTERES_COMENTARIOS = 500;
 const PATRON_EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-const PATRON_TELEFONO = /^\+\d{1,3}\s\d[\d\s]{5,}$/;
+const PATRON_TELEFONO = /^\+\d{1,3}(?:[\s-]?\d){6,14}$/;
 const PATRON_URL = /^https?:\/\/[^\s]+\.[^\s]+$/;
 
 const PAISES_OPERACION: readonly PaisOperacion[] = ['Estados Unidos', 'España', 'Ambos', 'Otro'];

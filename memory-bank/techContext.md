@@ -46,6 +46,7 @@ Los scripts están declarados en el manifiesto; su ejecución correcta no se da 
 | La advertencia de bajo volumen no invalida por sí misma la solicitud. | El Hito 2 la devuelve por separado en `advertencias`; la web pide confirmación antes de continuar. | [docs/hito2-utilidades.md](../docs/hito2-utilidades.md), [src/utils/validations.ts](../src/utils/validations.ts), [validation.js](../validation.js) |
 | El envío del formulario web es simulado; no hay backend de leads implementado en este flujo. | El código lo comenta explícitamente. | [validation.js](../validation.js) |
 | El sitio público se mantiene donde está hasta recibir confirmación para moverlo. | Instrucción explícita del usuario; actualmente las páginas están en raíz. | [index.html](../index.html), [application.html](../application.html) |
+| Los validadores del teléfono comparten la regla `/^\+\d{1,3}(?:[\s-]?\d){6,14}$/`. | Decisión aprobada: exige `+` y código de país de 1–3 dígitos, permite separador opcional espacio o guion entre dígitos y limita a 6–14 dígitos después del código; mantiene los validadores web y TypeScript alineados. | [validation.js](../validation.js), [src/utils/validations.ts](../src/utils/validations.ts), decisión del usuario (2026-12-22) |
 
 ## Restricciones técnicas y de negocio
 
@@ -58,13 +59,13 @@ Los scripts están declarados en el manifiesto; su ejecución correcta no se da 
 
 ## `.agents/`, `agents/` y `skills/`
 
-- `.agents/` corresponde a configuración del agente de código, no a una aplicación o funcionalidad de TrackFlow. **No existe actualmente en la raíz inspeccionada.**
+- `.agents/` corresponde a configuración del agente de código, no a una aplicación o funcionalidad de TrackFlow. Existe en la raíz e incluye dos reglas y una skill.
 - `agents/` y `skills/` son áreas de producto/ingeniería del monorepo para agentes de IA y capacidades reutilizables, según la guía raíz. [README.es.md](../README.es.md) · [agents/README.es.md](../agents/README.es.md) · [skills/README.es.md](../skills/README.es.md)
-- No confundir la configuración del agente de código con los agentes/skills que forman parte del trabajo del producto. (Distinción solicitada explícitamente por el usuario; existencia de `.agents/` pendiente.)
+- No confundir la configuración del agente de código con los agentes/skills que forman parte del trabajo del producto.
 
 ## Pendiente de confirmar
 
-- Identidad correcta del CEO: `CONTEXT.md`, `BRIEFING.md` y `docs/briefings/hito1-sitio-web.md` contienen nombres discrepantes. [CONTEXT.md](../CONTEXT.md) · [BRIEFING.md](../BRIEFING.md) · [docs/briefings/hito1-sitio-web.md](../docs/briefings/hito1-sitio-web.md)
+- Identidad correcta del CEO: `CONTEXT.md` menciona a Thomas Harry y Daniel Espinoza; `BRIEFING.md` menciona a Thomas Harry y Thomas Espinoza. No asumir cuál es correcto. [CONTEXT.md](../CONTEXT.md) · [BRIEFING.md](../BRIEFING.md)
 - Si se debe mover el sitio desde la raíz a `uis/website/`; no realizar el cambio sin confirmación.
 - Implementación y tecnología concreta de `uis/backoffice/` y de las APIs en `services/`; las ubicaciones están acordadas, pero los componentes no existen todavía.
-- Si las dependencias están instaladas y los scripts pasan en el entorno actual; no se valida aquí con una instalación.
+- Los comandos `npm.cmd install`, `npm.cmd run typecheck`, `npm.cmd run demo` y `npm.cmd run build:css` se ejecutaron correctamente en esta actualización; sus resultados y avisos están registrados en [progress.md](./progress.md).
